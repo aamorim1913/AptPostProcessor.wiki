@@ -6,7 +6,7 @@ The main preparation steps:
 * Using the rotation of calibration spheres determine the pivot point of the machine. (Create the %FN15RUN.A file using the  PRINTREF.h tool. 
 * Measure all the tools using a tool measurers for length and the MESTOOL.h and a machinable plate to measure r and length.
 The main steps of machining a part.
-* Align he wise using the XDIAL.h and ZDIAL.h the knowledge of the pivot point.
+* Align he vise using the XDIAL.h and ZDIAL.h the knowledge of the pivot point.
 * Square the socket using RETIFI-h and PROFILE.H. Tilt around and rectify.
 * Measure the stock using MSTOCK.h in testing mode.
 * Invoke the flip tool on the apt file using the val option to update to the measured stock size.
